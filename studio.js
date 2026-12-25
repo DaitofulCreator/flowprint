@@ -19,7 +19,7 @@ function refresh(){
   byId('title').disabled=!state.lettering;
   byId('title').value=state.title;
   document.querySelectorAll('#inks button').forEach((b,i)=>b.setAttribute('aria-pressed',i===state.palette));
-  for(const slider of document.querySelectorAll('[type=range]')){
+  for(const slider of document.querySelectorAll('#sliders [type=range]')){
     slider.value=state[slider.id];
     slider.style.setProperty('--fill',100*(slider.value-slider.min)/(slider.max-slider.min)+'%');
     byId(slider.id+'Value').value=slider.value;
