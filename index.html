@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flowprint — Landscape poster studio</title>
+<meta name="description" content="Compose a landscape print with layered terrain, hand-picked inks and paper grain. Export a full-resolution PNG from your browser.">
+<link rel="stylesheet" href="studio.css">
+<script defer src="landscape.js"></script>
+<script defer src="studio.js"></script>
+</head>
+<body>
+<header>
+<h1><svg viewBox="0 0 36 32" aria-hidden="true"><path d="M0 29L12 3h6L6 29zm9 0L21 3h6L15 29zm9 0L30 3h6L24 29z"/></svg>Flowprint</h1>
+<span class="tag">Poster studio</span>
+<button id="undo" title="Undo" aria-label="Undo"><svg viewBox="0 0 24 24"><path d="M9 5l-6 6 6 6M4 11h10q7 0 6 9"/></svg></button>
+<button id="redo" title="Redo" aria-label="Redo"><svg viewBox="0 0 24 24"><path d="M15 5l6 6-6 6m5-6H10q-7 0-6 9"/></svg></button>
+<button id="save" class="dark"><svg viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Export PNG</button>
+</header>
+<main>
+<section aria-label="Poster preview">
+<div class="paper"><canvas id="print" width="800" height="1000" aria-label="Landscape poster. Drag to reposition the sun."></canvas></div>
+<div class="caption">2400 × 3000 PX <span>·</span> 4:5 <span>·</span> PNG</div>
+</section>
+<aside>
+<div class="row"><h2>Studio</h2><button id="reset">↺ &nbsp;Reset</button></div>
+<h3>Ink palette</h3>
+<div id="inks"></div>
+<div class="row"><h3>Landscape</h3><small id="seed"></small></div>
+<button id="shuffle"><svg viewBox="0 0 24 24"><path d="M3 6h3c6 0 6 12 12 12h3m-3-3 3 3-3 3M3 18h3q2 0 4-3m4-6q2-3 4-3h3m-3-3 3 3-3 3"/></svg>New landscape</button>
+<div id="sliders"></div>
+<div class="row"><h3><label for="title">Poster title</label></h3><input id="lettering" type="checkbox" role="switch" aria-label="Show lettering" checked></div>
+<input id="title" maxlength="28" autocomplete="off" placeholder="Enter a title">
+<footer>Made by <a href="https://github.com/DaitofulCreator/flowprint">DaitofulCreator</a></footer>
+</aside>
+</main>
+</body>
+</html>
